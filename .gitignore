@@ -1,0 +1,28 @@
+# General ignores
+.env
+.DS_Store
+*.log
+*.sqlite3
+
+# Python (Backend) ignores
+backend/__pycache__/
+backend/.venv/
+backend/venv/
+backend/*.pyc
+backend/.pytest_cache/
+backend/instance/ # Flask specific, but good to include if applicable
+
+# Node.js / React (Frontend) ignores
+frontend/node_modules/
+frontend/build/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/coverage/
+
+# Explicitly ignore the docs folder
+docs/
